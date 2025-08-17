@@ -1,0 +1,1 @@
+Static files (favicons, etc.) go here.

@@ -1,0 +1,7 @@
+{
+  "/countdown/page": "app/countdown/page.js",
+  "/page": "app/page.js",
+  "/letters-videos/page": "app/letters-videos/page.js",
+  "/memories/page": "app/memories/page.js",
+  "/notes/page": "app/notes/page.js"
+}

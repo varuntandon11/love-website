@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  height: 100%;
+}
+body {
+  @apply bg-love-gradient min-h-screen text-slate-800;
+}
+a {
+  @apply underline decoration-pink-300 hover:decoration-pink-500;
+}
+.card {
+  @apply bg-white/80 backdrop-blur rounded-xl shadow-md p-6;
+}
+.btn {
+  @apply rounded-lg px-4 py-2 border border-pink-300 hover:border-pink-500;
+}
+.input {
+  @apply rounded-md border border-slate-300 px-3 py-2 w-full;
+}
+.label {
+  @apply text-sm text-slate-600;
+}
+.grid-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
